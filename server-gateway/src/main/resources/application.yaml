@@ -1,0 +1,14 @@
+# application.yaml
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"  # 开放所有 Actuator 端点
+  endpoint:
+    health:
+      show-details: always
+    jmx:
+      enabled: true   # 启用 JMX 监控
+spring:
+  jmx:
+    enabled: true
